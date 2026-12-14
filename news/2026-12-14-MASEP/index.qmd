@@ -1,0 +1,47 @@
+---
+title: "Konferencja MASEP 2026"
+description: "Udział przedstawiciela OJALAB w konferencji MASEP 2026"
+author:
+  - "Robert Pater"
+date: "2026-12-14"
+draft: false
+categories:
+  - conferences
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+::: {.panel-tabset}
+
+## Polski
+
+W dniach 25–27 listopada 2026 r. dr hab. Robert Pater, prof. uczelni uczestniczył w XVI Konferencji Naukowej MASEP 2026 (Measurement and Assessment of Social and Economic Phenomena), zorganizowanej przez Katedrę Statystyki Ekonomicznej i Społecznej Uniwersytetu Łódzkiego oraz Instytut Marketingu i Zrównoważonego Rozwoju Politechniki Łódzkiej. Konferencja odbyła się w Łodzi, w budynku Alchemium Politechniki Łódzkiej. Podczas wydarzenia prezentowano wyniki badań dotyczących pomiaru i analizy zjawisk społecznych i ekonomicznych, obejmujących m.in. problematykę rynku pracy, migracji, sztucznej inteligencji, metod statystycznych, polityki gospodarczej oraz zrównoważonego rozwoju.
+
+W drugim dniu konferencji Robert Pater uczestniczył w sesji tematycznej T13 prowadzonej w języku angielskim, podczas której wygłosił referat pt. „How Employers Recruit Refugees: Occupational Preferences and Wage Signalling in Polish Job Postings”, przygotowany wspólnie z Hermanem Cherniaievem, Samem Grantem oraz Graeme’em Royem. Referat przedstawiał wyniki badań wykorzystujących dane z internetowych ofert pracy do analizy zachowań pracodawców wobec uchodźców z Ukrainy po rozpoczęciu pełnoskalowej agresji Rosji na Ukrainę. W badaniu wykorzystano bazę około 2,5 mln internetowych ofert pracy opublikowanych w latach 2022–2025, pozwalającą analizować zmiany preferencji rekrutacyjnych pracodawców względem pracowników z Ukrainy.
+
+W prezentacji przedstawiciel OJALAB omówił regionalne i zawodowe zróżnicowanie ofert kierowanych do obywateli Ukrainy, ewolucję tych wzorców w czasie, a także różnice w zakresie proponowanych warunków zatrudnienia i oferowanych wynagrodzeń. Wyniki wskazywały między innymi na przesunięcie popytu z regionów wschodnich do centralnych i zachodnich części kraju, zmianę struktury zawodowej ofert kierowanych do uchodźców oraz brak jednoznacznych dowodów na występowanie systematycznej premii lub kary płacowej dla ofert adresowanych do pracowników z Ukrainy.
+
+Po wystąpieniu odbyła się dyskusja naukowa. Uczestnicy zadali pytania dotyczące odporności uzyskanych wyników na alternatywne metody szacowania błędów standardowych oraz możliwości zastosowania danych z internetowych ofert pracy do analiz języka płci (gendered language) w treści ogłoszeń rekrutacyjnych. Dyskusja potwierdziła zainteresowanie wykorzystaniem danych z internetowych ofert pracy (OJA) zarówno w analizach rynku pracy, jak i badaniach komunikacji rekrutacyjnej pracodawców.
+
+Udział w konferencji umożliwił zapoznanie się z aktualnymi kierunkami badań prowadzonych w obszarze ekonomii, statystyki i nauk o rynku pracy oraz nawiązanie kontaktów naukowych z badaczami z Polski. Szczególnie istotne były sesje poświęcone zastosowaniom sztucznej inteligencji, migracjom, pomiarowi zjawisk społeczno-ekonomicznych oraz wykorzystaniu nowych źródeł danych w badaniach ekonomicznych.
+
+Wyjazd konferencyjny oraz prezentowane badania zostały sfinansowane w ramach projektu Narodowego Centrum Nauki OJALAB „Online job advertisements to study skill demand and job search patterns” (nr 2024/53/B/HS4/01580). Projekt umożliwił pozyskanie, przetwarzanie oraz analizę danych z internetowych ofert pracy wykorzystanych w prezentowanym badaniu.
+
+
+## English
+
+On 25–27 November 2026, Professor Robert Pater participated in the 16th MASEP 2026 Scientific Conference (Measurement and Assessment of Social and Economic Phenomena), organised by the Department of Economic and Social Statistics at the University of Lodz and the Institute of Marketing and Sustainable Development at Lodz University of Technology. The conference was held in Łódź, at the Alchemium building of Lodz University of Technology. The event featured research findings on the measurement and analysis of social and economic phenomena, covering topics such as the labour market, migration, artificial intelligence, statistical methods, economic policy, and sustainable development.
+
+On the second day of the conference, Robert Pater participated in thematic session T13, conducted in English, where he presented a paper entitled “How Employers Recruit Refugees: Occupational Preferences and Wage Signalling in Polish Job Postings”, co-authored with Herman Cherniaiev, Sam Grant, and Graeme Roy. The paper presented research using online job advertisement data to analyse employer behaviour towards refugees from Ukraine following the onset of Russia’s full-scale invasion of Ukraine. In the study, there was used a database of approximately 2.5 million online job postings published between 2022 and 2025, allowing us to analyse changes in employers’ recruitment preferences regarding workers from Ukraine.
+
+During the presentation, the OJALAB representative discussed the regional and occupational variation in job offers targeted at Ukrainian citizens, the evolution of these patterns over time, and differences in the proposed terms of employment and offered wages. Among other findings, the results indicated a shift in demand from eastern regions to the central and western parts of the country, changes in the occupational structure of job offers directed at refugees, and a lack of conclusive evidence of a systematic wage premium or penalty for postings addressed to workers from Ukraine.
+
+The presentation was followed by an academic discussion. Participants asked questions regarding the robustness of the obtained results to alternative methods of estimating standard errors, as well as the potential of using online job advertisement data to analyse gendered language in recruitment postings. The discussion confirmed interest in using online job advertisement (OJA) data both in labour market analyses and in research on employers’ recruitment communication.
+
+Participation in the conference provided an opportunity to explore current research directions in economics, statistics, and labour market studies, and to establish academic contacts with researchers from Poland. Particularly valuable were the sessions devoted to applications of artificial intelligence, migration, the measurement of socio-economic phenomena, and the use of new data sources in economic research.
+
+The conference trip and the presented research were funded under the National Science Centre (NCN) project OJALAB, “Online job advertisements to study skill demand and job search patterns” (grant no. 2024/53/B/HS4/01580). The project enabled the acquisition, processing, and analysis of the online job advertisement data used in the presented study.
+
+:::
